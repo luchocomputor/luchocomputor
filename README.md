@@ -8,7 +8,7 @@
 <p>
 <a href="https://github.com/luchocomputor/cv/blob/main/cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/cv-dark.svg"><img height="30" alt="CV" src="assets/buttons/cv-light.svg"></picture></a>&nbsp;
 <a href="https://www.linkedin.com/in/louis-almairac"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><img height="30" alt="LinkedIn" src="assets/buttons/linkedin-light.svg"></picture></a>&nbsp;
-<a href="mailto:louis.almairac@enpc.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-dark.svg"><img height="30" alt="Email" src="assets/buttons/email-light.svg"></picture></a>
+<a href="mailto:louis.almairac@enpc.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-address-dark.svg"><img height="30" alt="louis.almairac@enpc.fr" src="assets/buttons/email-address-light.svg"></picture></a>
 </p>
 
 Final-year engineering student at École des Ponts, in the **MVA master (ENS Paris-Saclay)**. I work on foundation models for EEG and physiological signals, and on how brain signals relate to vision.
