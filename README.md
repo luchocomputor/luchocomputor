@@ -63,10 +63,6 @@ Code and write-up coming soon.
 
 **Caisse des Dépôts** · Machine learning intern, 2025 · LambdaMART learning-to-rank across emerging-market equity indices, with purged, embargoed time-series cross-validation.
 
-<details>
-<summary>More projects</summary>
-<br>
-
 **Martha** · Native iOS wardrobe app that suggests outfits with vision-language models (SwiftUI, Core ML).
 
 <p><a href="https://github.com/luchocomputor/martha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="26" alt="Code" src="assets/buttons/code-light.svg"></picture></a></p>
@@ -78,8 +74,6 @@ Code and write-up coming soon.
 <p><a href="https://github.com/luchocomputor/MistralAI_Alan_HealthCareHackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="26" alt="Code" src="assets/buttons/code-light.svg"></picture></a></p>
 
 **Sopra Steria** · Data science intern, 2024 · Root-cause analysis of metro delays for an RATP line-automation project.
-
-</details>
 
 <br>
 
