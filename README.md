@@ -17,40 +17,35 @@ Final-year engineering student at École des Ponts, in the **MVA master (ENS Par
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/labels/selected-dark.svg"><img height="18" alt="Selected work" src="assets/labels/selected-light.svg"></picture></p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<p><b>Can EEG tell when a player is in the zone?</b><br>
-<sub>Research internship · UQAM, Montréal · 2026</sub></p>
-<p>EEG from 26 Apex Legends players, decoded on players never seen in training (F1 = 0.76). Control analyses show the model reads an arousal shift, not flow itself. Paper submitted to ISCAS 2027.</p>
+<h4>Can EEG tell when a player is in the zone?<br><sub>Research internship · UQAM, Montréal · March–July 2026 · paper submitted to IEEE ISCAS 2027</sub></h4>
+
+Flow, the state of being fully absorbed in what you do, has no ground truth. At Ubisoft La Forge, 26 experienced players wore a 16-channel EEG headset during about four hours of *Apex Legends*, while small targets appeared at the edge of the screen every 20 to 30 seconds. A long run of missed targets marks a player absorbed in the game, and rest in the lobby between matches is the contrast.
+
+I built the pipeline from the raw recordings to cross-subject evaluation: multivariate EMD, Wigner-Ville band energies and Riemannian geometry on covariance matrices. It decodes play vs. rest on players never seen in training with F1 = 0.76, on par with an end-to-end EEG-Conformer. Control analyses (eye tracking, within-subject permutations, self-supervised probes) then show that the model reads a broad arousal shift between play and rest rather than flow itself, and the paper says so.
+
 <p>
-<a href="https://github.com/luchocomputor/flow-state-uqam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="30" alt="Code" src="assets/buttons/code-light.svg"></picture></a>
+<a href="https://github.com/luchocomputor/flow-state-uqam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="30" alt="Code" src="assets/buttons/code-light.svg"></picture></a>&nbsp;
+<a href="https://github.com/luchocomputor/flow-state-uqam/actions/workflows/tests.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/tests-dark.svg"><img height="30" alt="Tests" src="assets/buttons/tests-light.svg"></picture></a>
 </p>
-</td>
-<td width="50%" valign="top">
-<p><b>Video vs. image foundation models</b><br>
-<sub>MVA project · supervised by A. Marouani (Meta FAIR) · ongoing</sub></p>
-<p>V-JEPA 2.1 against DINOv3 on Something-Something V2: what comes from frame representations, and what from temporal integration? Temporal heads on frozen features, and time-reversal tests on 14 reverse class pairs.</p>
-<p><sub>No public code yet.</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p><b>EEG → Image</b><br>
-<sub>Neural Interfaces 2026 · Meta FAIR Brain &amp; AI, Alljoined</sub></p>
-<p>Which image is a person looking at, from one second of EEG? I fine-tuned REVE, an EEG foundation model, to predict DINOv2 image embeddings with a contrastive loss, evaluated on subjects never seen in training.</p>
+
+<h4>Video vs. image foundation models<br><sub>MVA project (object recognition and computer vision) · supervised by A. Marouani (Meta FAIR) · ongoing</sub></h4>
+
+Do video models understand time, or do they mostly recognise what is in each frame? We compare V-JEPA 2.1, trained on video, with DINOv3, trained on still images, on Something-Something V2, a dataset of short actions whose meaning depends on the order of the frames. Light temporal heads trained on frozen features separate what comes from the frame representations from what comes from integration over time. We also play videos backwards on 14 pairs of classes that are each other's reverse in time, to see which model actually notices.
+
+<sub>No public code yet.</sub>
+
+<h4>EEG → Image<br><sub>Neural Interfaces 2026 challenge · Meta FAIR Brain &amp; AI, Alljoined · November 2026</sub></h4>
+
+From the EEG recorded while a person looks at a natural image, predict the DINOv2 embedding of that image so that it can be retrieved from a gallery, on people and images never seen in training. I fine-tuned REVE, an EEG foundation model, with a contrastive loss, and combined it with small convolutional networks trained from scratch. The official validation split shared its subjects with training and pointed in the wrong direction, so I first rebuilt a local copy of the hidden evaluation; most of the gains came after that.
+
 <p>
 <a href="https://github.com/luchocomputor/eeg-to-image-ni26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="30" alt="Code" src="assets/buttons/code-light.svg"></picture></a>&nbsp;
 <a href="https://neural-interfaces26.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/challenge-dark.svg"><img height="30" alt="Challenge" src="assets/buttons/challenge-light.svg"></picture></a>
 </p>
-</td>
-<td width="50%" valign="top">
-<p><b>Reinforcement learning on a video game</b><br>
-<sub>Personal project · ongoing</sub></p>
-<p><sub>Code coming soon.</sub></p>
-</td>
-</tr>
-</table>
+
+<h4>Reinforcement learning on a video game<br><sub>Personal project · ongoing</sub></h4>
+
+Code and write-up coming soon.
 
 <br>
 
