@@ -19,10 +19,6 @@ Final-year engineering student at École des Ponts, in the **MVA master (ENS Par
 
 UQAM, Montréal · research internship, March–July 2026
 
-<p>
-<a href="https://github.com/luchocomputor/flow-state-uqam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/figures/uqam-strip-dark.svg"><img alt="Left: Apex Legends gameplay with a probe circle at the screen edge. Right: during matches, a streak of missed probes is labelled engaged; probes hit in the lobby are labelled rest; the model sees only the 10 seconds of EEG before each probe and must tell engaged from rest on players it has never seen." src="assets/figures/uqam-strip-light.svg"></picture></a>
-</p>
-
 - **26 players**, EEG recorded at Ubisoft La Forge. Multivariate EMD and Riemannian geometry match or beat deep-learning baselines.
 - Playing vs. resting decodes on unseen players: **F1 = 0.76**, leave-one-subject-out.
 - Control analyses show the model reads an **arousal shift, not flow itself**.
