@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Louis Almairac, foundation models for brain signals and video" src="assets/banner-light.svg">
+  <img alt="Louis Almairac, MVA (ENS Paris-Saclay), École des Ponts" src="assets/banner-light.svg">
 </picture>
 </p>
 
@@ -11,11 +11,13 @@
 <a href="mailto:louis.almairac@enpc.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-address-dark.svg"><img height="30" alt="louis.almairac@enpc.fr" src="assets/buttons/email-address-light.svg"></picture></a>
 </p>
 
-Final-year engineering student at École des Ponts, in the **MVA master (ENS Paris-Saclay)**. I study what models actually learn from signals that unfold in time: EEG, video, games.
+Most of my research so far is on EEG: a research internship at UQAM in Montréal, the Neural Interfaces 2026 challenge (Meta FAIR, Alljoined) and sleep recordings at École des Ponts. This year, in the MVA master, I work on video and image foundation models.
 
 **Looking for a 6-month research internship from April 2027.**
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/labels/selected-dark.svg"><img height="18" alt="Selected work" src="assets/labels/selected-light.svg"></picture></p>
+<br>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/labels/main-projects-dark.svg"><img height="18" alt="Main projects" src="assets/labels/main-projects-light.svg"></picture></p>
 
 <h4>Can EEG tell when a player is in the zone?<br><sub>Research internship · UQAM, Montréal · March–July 2026 · paper submitted to IEEE ISCAS 2027</sub></h4>
 
@@ -47,6 +49,7 @@ From the EEG recorded while a person looks at a natural image, predict the DINOv
 
 Code and write-up coming soon.
 
+<br>
 <br>
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/labels/earlier-dark.svg"><img height="18" alt="Earlier" src="assets/labels/earlier-light.svg"></picture></p>
