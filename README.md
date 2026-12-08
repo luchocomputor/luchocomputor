@@ -11,15 +11,19 @@
 <a href="mailto:louis.almairac@enpc.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-address-dark.svg"><img height="30" alt="louis.almairac@enpc.fr" src="assets/buttons/email-address-light.svg"></picture></a>
 </p>
 
-Final-year engineering student at École des Ponts, in the **MVA master (ENS Paris-Saclay)**. I work on foundation models for EEG and physiological signals, and on how brain signals relate to vision.
+Final-year engineering student at École des Ponts, in the **MVA master (ENS Paris-Saclay)**. I work on foundation models for EEG and physiological signals, and on visual representations for images and video (V-JEPA, DINO).
 
 **Looking for a 6-month research internship from April 2027.**
 
-**Highlights** · First-author paper, IEEE ISCAS 2027 (submitted) · Meta FAIR Brain & AI EEG-to-Image challenge · Learning-to-rank at Caisse des Dépôts · iOS app, 22k lines of Swift
+**Highlights** · First-author paper, IEEE ISCAS 2027 (submitted) · Meta FAIR Brain & AI EEG-to-Image challenge · Learning-to-rank at Caisse des Dépôts
 
 <br>
 
 ## Research
+
+**Video vs. image foundation models: order and direction** · MVA project, supervised by A. Marouani (Meta FAIR) · 2026-27, ongoing<br>
+On Something-Something V2, we compare the frozen video encoder V-JEPA 2.1 and the image encoder DINOv3, to separate what comes from frame representations and what comes from temporal integration: temporal heads on frozen features, and time-reversal tests on 14 reverse class pairs.<br>
+`V-JEPA 2.1` `DINOv3` `video understanding` `PyTorch`
 
 **EEG-to-Image challenge** · Meta FAIR Brain & AI, Alljoined, Yneuro · 2026<br>
 Which image is a person looking at, from one second of EEG, on people the model has never seen? I fine-tuned REVE, an EEG foundation model, to predict DINOv2 image embeddings with a contrastive loss, and ran the experiments through an agent-assisted loop with held-out-subject evaluation.<br>
@@ -47,7 +51,7 @@ Root-cause analysis of metro delays for an RATP line-automation project.
 
 ## Projects
 
-**Martha** · Native iOS wardrobe app that suggests outfits with vision-language models, 22k lines of Swift. [Repo](https://github.com/luchocomputor/martha)
+**Martha** · Native iOS wardrobe app that suggests outfits with vision-language models (SwiftUI, Core ML). [Repo](https://github.com/luchocomputor/martha)
 
 **QRT Data Challenge 2025** · Survival prediction for leukaemia patients from clinical and molecular data, with Institut Gustave Roussy. IPCW C-index of 0.755.
 
@@ -61,14 +65,5 @@ Root-cause analysis of metro delays for an RATP line-automation project.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luchocomputor/luchocomputor/output/contrib-dark.svg">
   <img alt="Contribution graph over the last year" src="https://raw.githubusercontent.com/luchocomputor/luchocomputor/output/contrib-light.svg">
-</picture>
-</p>
-
-## Tools
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Csklearn%2Cswift%2Csupabase%2Clatex%2Cgit&theme=dark">
-  <img alt="Python, PyTorch, scikit-learn, Swift, Supabase, LaTeX, Git" src="https://skillicons.dev/icons?i=py%2Cpytorch%2Csklearn%2Cswift%2Csupabase%2Clatex%2Cgit&theme=light">
 </picture>
 </p>
