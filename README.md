@@ -56,7 +56,10 @@ Code and write-up coming soon.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/labels/earlier-dark.svg"><img height="18" alt="Earlier" src="assets/labels/earlier-light.svg"></picture></p>
 
-**Sleep EEG Granger causality** · École des Ponts with CNRS, 2024-25 · Time-resolved spectral Granger causality on 1,985 full-night recordings (PhysioNet 2018); first-author poster at ISINP 2025. [Repo](https://github.com/luchocomputor/Medical-Time-Series-Research-Project) · [Poster](https://github.com/luchocomputor/Medical-Time-Series-Research-Project/blob/main/POSTER.pdf)
+**Sleep EEG Granger causality** · École des Ponts with CNRS, 2024-25 · Time-resolved spectral Granger causality on 1,985 full-night recordings (PhysioNet 2018); first-author poster at ISINP 2025.
+
+<p><a href="https://github.com/luchocomputor/Medical-Time-Series-Research-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="26" alt="Code" src="assets/buttons/code-light.svg"></picture></a>&nbsp;
+<a href="https://github.com/luchocomputor/Medical-Time-Series-Research-Project/blob/main/POSTER.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/poster-dark.svg"><img height="26" alt="Poster" src="assets/buttons/poster-light.svg"></picture></a></p>
 
 **Caisse des Dépôts** · Machine learning intern, 2025 · LambdaMART learning-to-rank across emerging-market equity indices, with purged, embargoed time-series cross-validation.
 
@@ -64,11 +67,15 @@ Code and write-up coming soon.
 <summary>More projects</summary>
 <br>
 
-**Martha** · Native iOS wardrobe app that suggests outfits with vision-language models (SwiftUI, Core ML). [Repo](https://github.com/luchocomputor/martha)
+**Martha** · Native iOS wardrobe app that suggests outfits with vision-language models (SwiftUI, Core ML).
+
+<p><a href="https://github.com/luchocomputor/martha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="26" alt="Code" src="assets/buttons/code-light.svg"></picture></a></p>
 
 **QRT Data Challenge 2025** · Survival prediction for leukaemia patients from clinical and molecular data, with Institut Gustave Roussy. IPCW C-index of 0.755.
 
-**Mistral AI x Alan hackathon** · LLM-powered food-waste prevention app built in 24 hours, 4th of 20+ teams. [Repo](https://github.com/luchocomputor/MistralAI_Alan_HealthCareHackathon)
+**Mistral AI x Alan hackathon** · LLM-powered food-waste prevention app built in 24 hours, 4th of 20+ teams.
+
+<p><a href="https://github.com/luchocomputor/MistralAI_Alan_HealthCareHackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="26" alt="Code" src="assets/buttons/code-light.svg"></picture></a></p>
 
 **Sopra Steria** · Data science intern, 2024 · Root-cause analysis of metro delays for an RATP line-automation project.
 
