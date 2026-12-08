@@ -11,7 +11,9 @@
 <a href="mailto:louis.almairac@enpc.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-address-dark.svg"><img height="30" alt="louis.almairac@enpc.fr" src="assets/buttons/email-address-light.svg"></picture></a>
 </p>
 
-Final-year student at École Nationale des Ponts et Chaussées, currently in the **MVA master at ENS Paris-Saclay**. Most of my research so far is on EEG: a research internship at UQAM in Montréal, the Neural Interfaces 2026 challenge (Meta FAIR, Alljoined) and sleep recordings at École des Ponts. This year I work on video and image foundation models.
+Final-year student at École Nationale des Ponts et Chaussées, currently in the **MVA master at ENS Paris-Saclay**.<br>
+Most of my research so far is on EEG: a research internship at UQAM in Montréal, the Neural Interfaces 2026 challenge (Meta FAIR, Alljoined) and sleep recordings at École des Ponts.<br>
+This year I work on video and image foundation models, and on reinforcement learning for a video game.
 
 **Looking for a 6-month research internship from April 2027.**
 
