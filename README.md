@@ -21,8 +21,8 @@ Final-year engineering student at École des Ponts, in the **MVA master (ENS Par
 <tr>
 <td width="50%" valign="top">
 <p><b>Can EEG tell when a player is in the zone?</b><br>
-<sub>UQAM, Montréal · 2026 · submitted to ISCAS 2027</sub></p>
-<p>EEG from 26 Apex Legends players, decoded on players never seen in training (F1 = 0.76). Control analyses show the model reads an arousal shift, not flow itself.</p>
+<sub>Research internship · UQAM, Montréal · 2026</sub></p>
+<p>EEG from 26 Apex Legends players, decoded on players never seen in training (F1 = 0.76). Control analyses show the model reads an arousal shift, not flow itself. Paper submitted to ISCAS 2027.</p>
 <p>
 <a href="https://github.com/luchocomputor/flow-state-uqam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="30" alt="Code" src="assets/buttons/code-light.svg"></picture></a>
 </p>
