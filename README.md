@@ -11,36 +11,30 @@
 <a href="mailto:louis.almairac@enpc.fr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/email-address-dark.svg"><img height="30" alt="louis.almairac@enpc.fr" src="assets/buttons/email-address-light.svg"></picture></a>
 </p>
 
-Final-year engineering student at École des Ponts, in the **MVA master (ENS Paris-Saclay)**. I study what models actually learn from signals that unfold in time: EEG first, and now video.
+Final-year engineering student at École des Ponts, in the **MVA master (ENS Paris-Saclay)**. I study what models actually learn from signals that unfold in time: EEG, video, games.
 
 **Looking for a 6-month research internship from April 2027.**
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/labels/featured-dark.svg"><img height="18" alt="Featured:" src="assets/labels/featured-light.svg"></picture><br>Can EEG tell when a player is in the zone?</h3>
-
-UQAM, Montréal · research internship, March–July 2026
-
-- **26 players**, EEG recorded at Ubisoft La Forge. Multivariate EMD and Riemannian geometry match or beat deep-learning baselines.
-- Playing vs. resting decodes on unseen players: **F1 = 0.76**, leave-one-subject-out.
-- Control analyses show the model reads an **arousal shift, not flow itself**.
-
-<p>
-<a href="https://github.com/luchocomputor/flow-state-uqam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="30" alt="Code" src="assets/buttons/code-light.svg"></picture></a>&nbsp;
-<a href="https://github.com/luchocomputor/flow-state-uqam/actions/workflows/tests.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/tests-dark.svg"><img height="30" alt="Tests" src="assets/buttons/tests-light.svg"></picture></a>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/paper-submitted-dark.svg"><img height="30" alt="Paper submitted to IEEE ISCAS 2027" src="assets/buttons/paper-submitted-light.svg"></picture>
-</p>
-
-<br>
-
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/labels/now-dark.svg"><img height="18" alt="Now: vision and foundation models" src="assets/labels/now-light.svg"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/labels/selected-dark.svg"><img height="18" alt="Selected work" src="assets/labels/selected-light.svg"></picture></p>
 
 <table>
 <tr>
+<td width="50%" valign="top">
+<p><b>Can EEG tell when a player is in the zone?</b><br>
+<sub>UQAM, Montréal · research internship, 2026 · submitted to ISCAS 2027</sub></p>
+<p>EEG from 26 Apex Legends players, decoded on players never seen in training (F1 = 0.76). Control analyses show the model reads an arousal shift, not flow itself.</p>
+<p>
+<a href="https://github.com/luchocomputor/flow-state-uqam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="30" alt="Code" src="assets/buttons/code-light.svg"></picture></a>
+</p>
+</td>
 <td width="50%" valign="top">
 <p><b>Video vs. image foundation models</b><br>
 <sub>MVA project · supervised by A. Marouani (Meta FAIR) · ongoing</sub></p>
 <p>V-JEPA 2.1 against DINOv3 on Something-Something V2: what comes from frame representations, and what from temporal integration? Temporal heads on frozen features, and time-reversal tests on 14 reverse class pairs.</p>
 <p><sub>No public code yet.</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <p><b>EEG → Image</b><br>
 <sub>Neural Interfaces 2026 · Meta FAIR Brain &amp; AI, Alljoined</sub></p>
@@ -49,6 +43,11 @@ UQAM, Montréal · research internship, March–July 2026
 <a href="https://github.com/luchocomputor/eeg-to-image-ni26"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/code-dark.svg"><img height="30" alt="Code" src="assets/buttons/code-light.svg"></picture></a>&nbsp;
 <a href="https://neural-interfaces26.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/challenge-dark.svg"><img height="30" alt="Challenge" src="assets/buttons/challenge-light.svg"></picture></a>
 </p>
+</td>
+<td width="50%" valign="top">
+<p><b>Reinforcement learning on a video game</b><br>
+<sub>Personal project · ongoing</sub></p>
+<p><sub>Code coming soon.</sub></p>
 </td>
 </tr>
 </table>
